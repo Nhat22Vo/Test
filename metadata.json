@@ -1,0 +1,8 @@
+{
+  "name": "Minerva Solutions",
+  "description": "A high-end, AI-powered strategic consulting landing page with integrated Gemini-based business intelligence tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
